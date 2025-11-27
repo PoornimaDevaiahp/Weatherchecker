@@ -82,6 +82,7 @@ button:hover {
     .search-container,
     .compare-container {
         flex-direction: column;
+         flex-wrap: wrap;
     }
 
     input,
