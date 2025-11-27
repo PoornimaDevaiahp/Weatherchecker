@@ -1,86 +1,107 @@
- body {
-     font-family: Arial, sans-serif;
-     background: #eef4f7;
-     margin: 0;
-     padding: 0;
- }
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4f7;
+    margin: 0;
+    padding: 0;
+}
 
- .container {
-     max-width: 700px;
-     margin: auto;
-     padding: 25px;
-     margin-top: 20px;
-     border-radius: 12px;
-     box-shadow: 0 0 10px #796060;
-     background: white;
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #796060;
+    background: white;
+}
 
- }
+h2,
+h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
 
- h2,
- h3 {
-     text-align: center;
-     margin-bottom: 15px;
- }
+.search-container,
+.compare-container {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+}
 
- .search-container,
- .compare-container {
-     display: flex;
-     gap: 5px;
-     margin-bottom: 10px;
- }
+input {
+    flex: 1;
+    border: 2px solid #aaa;
+    border-radius: 8px;
+    font-size: 20px;
+    padding: 10px;
+}
 
- input {
-     flex: 5;
-     border: 2px solid #aaa;
-     border-radius: 8px;
-     font-size: 20px;
-     padding: 10px;
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #7bb0e9;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
- }
+button:hover {
+    background: #ad7cf1;
+}
 
- button {
-     padding: 10px 15px;
-     border: none;
-     background: #7bb0e9;
-     color: white;
-     border-radius: 5px;
-     cursor: pointer;
- }
+.weather-card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border-left: 5px solid #78abe1;
+}
 
- button:hover {
-     background: #ad7cf1;
- }
+.hidden {
+    display: none;
+}
 
- .weather-card {
-     background: #f8f9fa;
-     padding: 15px;
-     border-radius: 10px;
-     margin-bottom: 15px;
-     border-left: 5px solid #78abe1;
- }
+.compare-grid {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
 
- .hidden {
-     display: none;
- }
-
- .compare-grid {
-     display: flex;
-     gap: 10px;
-     margin-top: 15px;
- }
-
- .compare-card {
-     flex: 1;
-     background: #fff;
-     border-left: 5px solid #28a745;
-     padding: 10px;
-     border-radius: 8px;
-     box-shadow: 0 0 5px #ccc;
- }
+.compare-card {
+    flex: 1;
+    background: #fff;
+    border-left: 5px solid #28a745;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px #ccc;
+}
 
 
- @media (max-width: 500px) {
-     .compare-grid {
-         flex-direction: column;
-     }
- }
+@media (max-width: 400px) {
+    .compare-grid {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 300px) {
+    .search-container,
+    .compare-container {
+        flex-direction: column;
+    }
+
+    input,
+    button {
+        width: 100%;
+        flex: 1;
+        font-size: 16px;
+    }
+
+    h2, h3 {
+        font-size: 20px;
+    }
+
+    .weather-card, .compare-card {
+        padding: 8px;
+    }
+}
