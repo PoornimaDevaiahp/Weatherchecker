@@ -32,7 +32,7 @@ input {
     flex: 1;
     border: 2px solid #aaa;
     border-radius: 8px;
-    font-size: 20px;
+    font-size: 18px;
     padding: 10px;
 }
 
@@ -77,31 +77,30 @@ button:hover {
 }
 
 
-@media (max-width: 400px) {
-    .compare-grid {
-        flex-direction: column;
-    }
-}
+@media (max-width: 600px) {
 
-
-@media (max-width: 300px) {
     .search-container,
     .compare-container {
         flex-direction: column;
     }
 
-   input,
-button {
-    width: 100%;
-    flex: 1;
-    font-size: 16px;
-}
-
-    h2, h3 {
-        font-size: 20px;
+    input,
+    button {
+        width: 100%;
+        font-size: 16px;
     }
 
-    .weather-card, .compare-card {
-        padding: 8px;
+    h2,
+    h3 {
+        font-size: 22px;
+    }
+
+    .compare-grid {
+        flex-direction: column;
+    }
+
+    .weather-card,
+    .compare-card {
+        padding: 10px;
     }
 }
