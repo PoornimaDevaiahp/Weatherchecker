@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Weather Checker</h2>
+
+
+        <div class="search-container">
+            <input id="cityInput" type="text" placeholder="Enter city name...">
+            <button onclick="getWeather()">Search</button>
+            
+        </div>
+
+
+        <div id="weatherResult" class="weather-card hidden"></div>
+
+        <button id="saveBtn" class="hidden" onclick="saveCity()"> Save City</button>
+       
+
+        <h3>Saved Cities</h3>
+        <ul id="savedCities"></ul>
+
+        <hr>
+
+        <h2>Compare Two Cities</h2>
+        <div class="compare-container">
+            <input id="city1" type="text" placeholder="City 1">
+            <input id="city2" type="text" placeholder="City 2">
+            <button onclick="compareWeather()">Compare</button>
+        </div>
+
+        <div id="compareResult" class="compare-grid"></div>
+    </div>
+
+
+</body>
+
+</html>
